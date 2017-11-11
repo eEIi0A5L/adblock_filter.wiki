@@ -1,4 +1,2 @@
-Welcome to the adblock_filter wiki!
-# もちフィルタ
-もちフィルタは軽量な広告ブロックフィルタです。
-[もちフィルタ](https://www.yahoo.co.jp)
+* [もちフィルタ](https://github.com/eEIi0A5L/adblock_filter/wiki/mochi_filter)
+* [ねぎフィルタ](https://github.com/eEIi0A5L/adblock_filter/wiki/negi_filter)
