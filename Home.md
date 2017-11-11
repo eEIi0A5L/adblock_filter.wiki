@@ -1,3 +1,3 @@
 Welcome to the adblock_filter wiki!
-# これはh1です
-## これはh2です
+# もちフィルタ
+もちフィルタは軽量な広告ブロックフィルタです。
